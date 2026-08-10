@@ -24,7 +24,7 @@ Welcome to my GitHub profile! I'm a passionate Businessman with a strong interes
 
 ## 📫 How to Reach Me
 - GitHub: [CooperDActor-bytes](https://github.com/CooperDActor-bytes)
-- Email: cooper@salty.cool
+- Email: ghcontact@salty.cool
 
 
 ## ⚡ Fun Fact
