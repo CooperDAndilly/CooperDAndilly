@@ -23,7 +23,7 @@ Welcome to my GitHub profile! I'm a passionate Businessman with a strong interes
 - DevOps practices and tools
 
 ## 📫 How to Reach Me
-- GitHub: [CooperDActor-bytes](https://github.com/CooperDActor-bytes)
+- GitHub: [CooperDAndilly](https://github.com/CooperDAndilly)
 - Email: ghcontact@salty.cool
 
 
@@ -32,7 +32,9 @@ Welcome to my GitHub profile! I'm a passionate Businessman with a strong interes
 - I enjoy sleeping.
 
 ## 📈 GitHub Stats
-![CooperDActor-bytes's GitHub stats](https://github-readme-stats.vercel.app/api?username=CooperDActor-bytes&show_icons=true&theme=radical)
+![CooperDAndilly's GitHub stats](https://github-readme-stats.vercel.app/api?username=CooperDAndilly&show_icons=true&theme=radical)
 
 ## 🚀 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CooperDActor-bytes&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CooperDAndilly&layout=compact&theme=radical)
+
+note: this was made with early AI.. more to come
