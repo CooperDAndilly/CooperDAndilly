@@ -1,40 +1,18 @@
-# Hi there, I'm Cooper D'Andilly! 👋
+# G'day
 
-Welcome to my GitHub profile! I'm a passionate Businessman with a strong interest in open-source projects and continuous learning. Here's a bit more about me:
+Welcome to my GitHub profile. I'm a passionate idiot.
 
-## 🌱 What I'm Learning
-- Advanced algorithms and data structures
-- Machine learning and AI
-- Cloud computing with AWS
+<!-- really? unified? how cunty can i be? its just for simplicity and its cheaper to just dba instead of spin up a seperate corp -->
+Working on [D'Andilly Communications](https://github.com/dandillycommunications) - a unified company that probably will provide email and game hosting. 
+and other misc projects i find interesting or need for one reason or another
 
-## 👯 Looking to Collaborate On
-- Open-source projects
-- Innovative tech solutions
-- Community-driven development
+i have half a blog at [salty.cool](http://salty.cool)
+and my project website at [cooperdandilly.com](cooperdandilly.com)
 
-## 🤔 Looking for Help With
-- Improving code quality and performance
-- Debugging complex issues
-- Getting feedback on my projects
 
-## 💬 Ask Me About
-- Web development (JavaScript, HTML, CSS)
-- Backend development (Node.js, Python)
-- DevOps practices and tools
+---> Let’s not get bogged down with whose fault it was - Jeremy Clarkson <---
 
-## 📫 How to Reach Me
+
+## Contact / Links
 - GitHub: [CooperDAndilly](https://github.com/CooperDAndilly)
-- Email: ghcontact@salty.cool
-
-
-## ⚡ Fun Fact
-- I'm an avid businessman.
-- I enjoy sleeping.
-
-## 📈 GitHub Stats
-![CooperDAndilly's GitHub stats](https://github-readme-stats.vercel.app/api?username=CooperDAndilly&show_icons=true&theme=radical)
-
-## 🚀 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CooperDAndilly&layout=compact&theme=radical)
-
-note: this was made with early AI.. more to come
+- Email: contact@salty.cool
