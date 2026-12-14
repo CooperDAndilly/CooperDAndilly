@@ -1,6 +1,6 @@
 # G'day
 
-Welcome to my GitHub profile. I'm a passionate idiot.
+Welcome to my GitHub profile. 
 
 <!-- really? unified? how cunty can i be? its just for simplicity and its cheaper to just dba instead of spin up a seperate corp -->
 Working on [D'Andilly Communications](https://github.com/dandillycommunications) - a unified company that probably will provide email and game hosting. 
